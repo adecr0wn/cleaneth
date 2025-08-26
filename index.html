@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style.css">
+ <title>clean</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous">
+</script>
+
+</head>
+<body>
+ 
+
+<!--Header-->
+ <nav> 
+  <h1 id="logo">CLEANETH</h1>
+  <div class="navbar">
+   <ul>
+    <i id="menu-close" class="fa fa-times"></i>
+    <li><a href="index.html">Home</a>
+    <li><a href="about.html">About</a>
+    <li><a href="services.html">Services</a>
+    <li><a href="contact.html">Contact</a>
+   </ul>
+   <img id="menu-ham" src="images/ham menu.png" alt="">
+  </div>
+  
+</nav>
+
+
+<!--Home section-->
+<section id="home">
+    <h2> Welcome to Cleaneth – Spotless Spaces & Stress-Free Living</h2>
+    <p> At Cleaneth, we believe a clean space is a happy space. Whether it’s your home, office, or commercial space, our trusted
+    cleaning professionals bring freshness, order, and peace of mind to your environment.</p>
+    <div class="btn">
+        <a href="">
+            Book a Cleaning Today
+        </a>
+    </div>
+
+</section>
+
+
+
+<!--Home-about section-->
+
+<section id="about">
+    <h1>Why Choose Cleaneth?
+</h1>
+
+    <div class="about-base">
+        <div class="about-box">
+            <h3>Trusted Professionals</h3>
+            <p>Our cleaners are trained, reliable, and background-checked to give you peace of mind every time. Our team is made up of skilled and dependable cleaners who are fully trained and background-checked. With Cleaneth, you
+            can relax knowing your space is in safe, capable hands.
+ </p>
+        </div>
+        <div class="about-box">
+            <h3>Eco-Friendly Solutions</h3>
+            <p>We use safe, green cleaning products that protect your family, pets, and the environment.We care about your health and the planet. That’s why we use non-toxic, eco-friendly cleaning products that are safe for
+            children, pets, and the environment—without compromising on results.
+</p>
+        </div>
+        <div class="about-box">
+            <h3>100% Satisfaction</h3>
+            <p>If you’re not happy, we’ll make it right. Your satisfaction is our top priority. Your happiness matters to us. If something isn’t up to standard, we’ll come back and make it right at no extra cost.
+            With Cleaneth, spotless results are always guaranteed.
+ </p>
+        </div>
+    </div>
+</section>
+
+
+
+<!--Home-contact-->
+<section id="contact">
+    <div class="contact-text">
+        <h3>
+        Get in Touch with Cleaneth
+        </h3>
+        <p>
+            We’d love to hear from you! Whether you’re ready to book a cleaning or just have a few questions, our team is here to
+            help.
+        </p>
+
+    </div>
+
+    <div class="contact-form">
+        <h3>Contact Us</h3>
+    <input type="" placeholder="Name">
+    <input type="" placeholder="Email">
+    <input type="" placeholder="Description" id="describe">
+    
+    <div class="btn">
+        <a class="brown" href="">
+            Submit
+        </a>
+    
+    </div></div>
+
+</section>
+
+<footer>
+    <!-- Company Info -->
+        <div class="footer-section">
+            <h3>Cleaneth</h3>
+            <ul>
+                <li>&#10003; Reliable & Trusted Service</li>
+                <li>&#10003; Eco-Friendly Cleaning</li>
+                <li>&#10003; Affordable Pricing</li>
+                <li>&#10003; 100% Satisfaction Guarantee</li>
+            </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section-link">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+
+        <div class="footer-section">
+            <h3>Working Hours</h3>
+            <p>Mon – Fri: 8:00am – 6:00pm</p>
+            <p>Sat: 9:00am – 4:00pm</p>
+            <p>Sun: Closed</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact Us</h4>
+            <p>Email: adecrown@cleaneth.com</p>
+            <p>Phone: +234 814 271 3181</p>
+        </div>
+
+
+    
+
+    <!-- Bottom bar-->
+    <div class="footer-bottom">
+        <p>&copy; 2025 Cleaneth. All Rights Reserved. | Designed by <span class="designer">adecrown</span> </p>
+    
+</div>  
+</footer>
+
+<script>
+    $('#menu-ham').click(function () {
+            $('nav .navbar ul').addClass('active')
+        });
+
+    $('#menu-close').click(function(){
+        $('nav .navbar ul').removeClass('active')
+    });
+</script>
+
+</body>
+</html>
